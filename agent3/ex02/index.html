@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outreach Emails</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">Sales Outreach</p>
+            <h1 class="publication-name">Prospect Emails</h1>
+            <p class="publication-tagline">Data-driven. Personal. Actually sent.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="emails-list">
+                    <div class="email-card">
+            <div class="email-number">Client 1</div>
+            <p>Hi Sophie,</p>
+            <br>
+            <p>I noticed MediCare Solutions is currently managing patient information with Excel and paper records, which creates a heavy manual workload and lacks a centralized data system.</p>
+            <p>With 120 employees, streamlining this process before your Q3 audit could significantly reduce errors and free up your operations team.</p>
+            <p>Our platform can consolidate patient data into a single, secure repository, eliminating the need for duplicate entry and paper handling.</p>
+            <p>Would you be open to a brief call next week to explore how we can help you achieve a smoother audit preparation?</p>
+        </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 3x0 &mdash; Feed the Machine &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const list = document.querySelector(".emails-list");
+        if (list && list.children.length === 0) {
+            list.innerHTML = '<p class="empty-state">Run outreach.py to see outreach emails here.</p>';
+        }
+    </script>
+</body>
+</html>
